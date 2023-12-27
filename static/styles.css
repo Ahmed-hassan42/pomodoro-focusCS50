@@ -1,0 +1,136 @@
+#body{
+  background-image: url('d6e32bf37b8d9040f8b012406ddeed38.jpg');
+  font-family: 'Montserrat', sans-serif;
+  background-size: 100% 100%;
+}
+.footer {
+    position: fixed;
+    width: 100%;
+    bottom:0;
+    height: 60px;
+    font-size: 40px;
+    background-color: #ffffff;
+
+
+ }
+
+ .noise{
+    width: 95.6%;
+    height: 100%;
+    background-color: #ffffff;
+    display: block;
+
+  }
+
+  .noises{
+    border: none;
+    background-color:transparent;
+    font-weight:bold;
+    font-size:20px;
+
+  }
+  #main{
+    background-image: url('earth.jpg');
+    background-size: 100% 130%;
+    color: #ffffff;
+    padding:60px;
+    margin:80px;
+    text-align: center;
+    border: 3px solid #ffffff;
+  }
+  #quote{
+    padding:0px;
+    margin:0px;
+    text-align:center;
+    font-size:25px;
+    font-style: italic;
+    color: #ffffff;
+    font-family: 'Pacifico', cursive;
+    -webkit-text-stroke-width: 0.3px; -webkit-text-stroke-color: black;
+
+
+  }
+
+  .start{
+    background-color: transparent;
+    border: 4px solid #ffffff;
+    color: white;
+    padding: 5px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 36px;
+    transition-duration: 0.4s;
+    -webkit-text-stroke-width: 1px; -webkit-text-stroke-color: black;
+
+    }
+    .start:hover {
+      background-color: #ffffff;
+      color: white;
+      box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+
+    }
+ .dropbtn {
+   background-color: #ffffff;
+   border: none;
+   color:black;
+   cursor: pointer;
+   font-size:16px;
+   font-weight:bold;
+
+ }
+
+ .dropdown {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  font-size: 20px;
+  bottom :1.5%;
+  right :1%;
+ }
+
+ .dropdown-content {
+   display: none;
+   position: absolute;
+   right: 0;
+   background-color: #ffffff;
+   min-width: 160px;
+   bottom: 30px;
+   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+   z-index: 1;
+ }
+
+ .dropdown-content a {
+   color: black;
+   padding: 12px 16px;
+   text-decoration: none;
+   display: block;
+ }
+
+ .dropdown-content a:hover {background-color: black;   transition-duration: 0.4s;
+ }
+
+ .dropdown:hover .dropdown-content {
+   display: block;
+   transition-duration: 0.4s;
+
+ }
+ .control-btn {
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  outline: none;
+  position: fixed;
+  bottom: 1.5%;
+  left: 1%;
+  font-weight:bold;
+ }
+ .control-slider {
+  width: 100px;
+  margin-top: 10px;
+  position: fixed;
+  bottom: 1.8%;
+  left: 7%;
+}
