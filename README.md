@@ -9,5 +9,10 @@ The two HTML files are used to create one HTML page, but it seemed more convenie
 
 Lastly, the Python file is the Flask app that manages the routes in the web app. There is another Python file called instructions.py, but its only purpose is to store the quotes in the database, so it is only used once.
 
+Some debated certain design choices
+
+The first thing I encountered was the style of the webpage. Initially, I thought it would be better to include a stop button to pause the timer and play it again. However, upon considering the major goal of this project, it seemed more effective not to have this button and create an environment where users feel committed without an alternative choice readily available. Once the timer is initiated, the idea is to encourage users to keep working without the option to pause easily.
+
+While you can refresh the page or even change the timer to stop it, starting again might not be satisfying for you as a user. You might prefer to persist with your work and witness the timer reaching 00:00 rather than repeatedly starting afresh. Initiating a new session in the middle might make the user feel as if something went wrong, as if the session wasn't completed, or as if it hadn't started at all. The absence of a pause button aims to motivate the user to be more determined to finish the task. I've personally tried this approach, and it worked amazingly well for me. I hope it proves useful for others too.
 
 
